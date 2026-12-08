@@ -2,7 +2,7 @@
 
 **One line:** Factories fund tree planting. A satellite checks the trees every quarter. Farmers are paid only while the trees are alive. The factory's own emission claims are checked on the same ledger.
 
-Based on the deck "Shajar Ledger.pptx". Team: Baneen Raza, Ayesha Maryam, Neha Shoaib, Shiza Tariq.
+Based on the deck "Shajar Ledger.pptx". Team: Baneen Raza, Ayesha Maryam.
 
 ---
 
@@ -105,15 +105,6 @@ Add tests for all five, plus the threshold edge case (exactly 0.35 pays).
 
 ---
 
-## 6. Task split (from the roles in the deck)
-
-| Person | Owns | Deliverable |
-|---|---|---|
-| Ayesha Maryam | Satellite pipeline | `ndvi.py`: polygon + quarter -> NDVI, with cached results |
-| Neha Shoaib | App and tests | Streamlit pages, rule engine, validation, pytest suite |
-| Baneen Raza | Strategy, pilot story, claim check | Climate TRACE comparison, demo script, pitch |
-| Shiza Tariq | Factories, farmers, field data | Plot polygons, sample farmers/factories, field-visit evidence for the demo |
-
 ### Timeline (assumes a 24 to 48 hour event; scale to fit)
 
 | Block | Goal |
@@ -126,7 +117,7 @@ Add tests for all five, plus the threshold edge case (exactly 0.35 pays).
 
 ---
 
-## 7. Demo script (3 minutes)
+## 6. Demo script (3 minutes)
 
 1. **Problem (20 s):** "Factories pay for trees. Nobody checks that they are alive."
 2. **Plot (40 s):** open the Kotri plot, show Feb NDVI 0.59, PKR 800,000 paid.
@@ -137,7 +128,7 @@ Add tests for all five, plus the threshold edge case (exactly 0.35 pays).
 
 ---
 
-## 8. Risks and fallbacks
+## 7. Risks and fallbacks
 
 | Risk | Fallback |
 |---|---|
@@ -149,7 +140,7 @@ Add tests for all five, plus the threshold edge case (exactly 0.35 pays).
 
 ---
 
-## 9. Judging checklist
+## 8. Judging checklist
 
 - [ ] Live or cached demo works end to end with no manual edits
 - [ ] Real data shown (Sentinel-2, Climate TRACE), not mock numbers
