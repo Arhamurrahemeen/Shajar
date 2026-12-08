@@ -51,4 +51,4 @@ npm run build        # production build
 
 ## Team
 
-Baneen Raza, Ayesha Maryam, Neha Shoaib, Shiza Tariq.
+Baneen Raza, Ayesha Maryam, Neha Shoaib, Shiza Tariq, Muhammad Arham.
